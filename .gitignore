@@ -1,0 +1,19 @@
+# Visual Studio / .NET
+.vs/
+**/bin/
+**/obj/
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# IDE varios
+.vscode/
+.idea/
+
+# Paquetes locales
+**/packages/
+
+# Config locales opcionales
+appsettings.*.local.json
+appsettings.Development.json
